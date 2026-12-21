@@ -1,6 +1,6 @@
 # NexynLabs
 
-We're **Smellon** and **Hiatus**, two developers working on software protection, cryptography, and low-level tooling. We've been doing reverse engineering and systems programming since 2019.
+We're **Smellon** and **Hiatus**, two developers working on software protection, cryptography, low-level tooling, games, and whatever else we want. We've been doing reverse engineering and systems programming since 2019.
 
 ---
 
