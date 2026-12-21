@@ -13,9 +13,11 @@ We're **Smellon** and **Hiatus**, two developers working on software protection,
 
 ---
 
-## What Nexyn is
+## What Nexyn ~is~ was
 
-[Nexyn](https://nexyn.net) provides authentication, licensing, obfuscation, and server-side protection for Windows and Linux software. Public tooling and SDKs are coming.
+[Nexyn](https://nexyn.net) provided authentication, licensing, obfuscation, and server-side protection for Windows and Linux software.
+
+The project has been discontinued, and will be worked on and published soon as open-source.
 
 ## The team
 
