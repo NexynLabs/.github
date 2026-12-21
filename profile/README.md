@@ -1,6 +1,6 @@
 # NexynLabs
 
-We're **Smellon** and **Hiatus**, two developers working on software protection, cryptography, low-level tooling, games, and whatever else we want. We've been doing reverse engineering and systems programming since 2019.
+We're a very large team of developers working on software protection, cryptography, low-level tooling, games, and whatever else we want. We've been doing reverse engineering and systems programming since 2019.
 
 ---
 
@@ -19,7 +19,7 @@ We're **Smellon** and **Hiatus**, two developers working on software protection,
 
 The project has been discontinued, and will be worked on and published soon as open-source.
 
-## The team
+## The founders
 
 * **Smellon** - Co-founder, systems engineer. [YouTube](https://youtube.com/@Smellon)
 * **Hiatus** - Co-founder, systems engineer
